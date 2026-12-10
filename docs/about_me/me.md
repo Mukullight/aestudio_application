@@ -29,11 +29,17 @@
         <li><strong>The economic impacts of AI.</strong> Unemployment, wealth concentration, hyperinflation, the loss of free capital and the effects on small and medium businesses are very real, and much scarier with AI involved. I am very concerned about mass labour displacement, increasing wealth inequality and the loss of human morality.</li>
       </ol>
 
-      <p>I thrive in a flat hierarchy driven by a shared, mission‑focused culture of urgency. I value an inclusive, welcoming environment where diverse ideas are nurtured through continuous questioning, and colleagues build lasting, supportive relationships. For me, a positive workspace means transparency, equality and constructive positive reinforcement, completely free from office politics, favouritism and microaggressions. I appreciate harmless humour that respects mental health and performance. Ultimately, I am looking for a collaborative team where values genuinely drive people and agendas align toward a combined goal, and toxic behaviours are never tolerated.</p>
+      <p>With the limited resources I have, I have been trying to influence and engage the industry by sharing my work. My research, projects and writing are all on this site.</p>
+
+      <p>As for the kind of place I want to do this work in: I thrive in a flat hierarchy driven by a shared, mission‑focused culture of urgency. I value an inclusive, welcoming environment where diverse ideas are nurtured through continuous questioning, and colleagues build lasting, supportive relationships. For me, a positive workspace means transparency, equality and constructive positive reinforcement, completely free from office politics, favouritism and microaggressions. I appreciate harmless humour that respects mental health and performance. Ultimately, I am looking for a collaborative team where values genuinely drive people and agendas align toward a combined goal, and toxic behaviours are never tolerated.</p>
 
       <p>It would truly be an honour to work with such a great team at AE Studio. Working on the front lines of AI safety, I really believe I would be able to create real impact. I am a good communicator and a good programmer, I understand what it takes to bring change, and most importantly, I am deeply driven by the mission. I am happy to present my work and research findings, and to take part in deep discussions on threat intelligence, deception, proxy gaming, interpretability, evaluation, alignment and red teaming.</p>
 
       <p class="letter-sign">Warm regards,<br><strong>Mukul Namagiri</strong></p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="../../assets/Mukul_Namagiri_Cover_Letter.pdf" download="Mukul_Namagiri_Cover_Letter_AE_Studio.pdf">Download cover letter <span class="arr">↓</span></a>
+      </div>
     </article>
   </div>
 </section>
